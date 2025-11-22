@@ -1,0 +1,36 @@
+{
+  "name": "Krishna Sharma",
+  "title": "web Developer",
+  "contact": {
+    "email": "krishnasharma38801@gmail.com",
+    "phone": "+91-XXXXXXXXXX"
+  },
+  "skills": ["Python", "HTML", "CSS", "JavaScript", "Node.js", "React", "SQL"],
+  "about": "Passionate web developer with strong design sense and full-stack skills.",
+  "education": [
+    {
+      "degree": "Bachelor of Computer Applications",
+      "year": "Currently in 2nd year",
+      "University": "GLA University, Mathura"
+    },
+    {
+      "degree": "Intermediate Science",
+      "year": "2024",
+      "institute": "Hanuman Prasad Dhanuka Ramanreti, Vrindavan"
+    }
+  ],
+  "experience": [
+    {
+      "role": "Freelancer Web Developer",
+      "company": "XYZ company",
+      "duration": "2024 - 2025",
+      "description": "Worked on UI/UX, backend APIs, and responsive websites using Node.js, React."
+    },
+    {
+      "role": "ABC",
+      "company": "XYZ company",
+      "duration": "202X",
+      "description": "Designed creative pages and coded interactive features in JavaScript."
+    }
+  ]
+}
